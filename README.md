@@ -1,4 +1,4 @@
-<h1>EYVERSQ</h1>
+<h1>EYVER GÓMEZ</h1>
 
 <p><samp>FRONTEND ENGINEER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>OPEN SOURCE CONTRIBUTOR</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>● AVAILABLE FOR WORK</b></samp></p>
 

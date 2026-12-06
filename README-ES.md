@@ -1,6 +1,6 @@
 <h1>EYVER GÓMEZ</h1>
 
-<p><samp>INGENIERO FRONTEND&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>CÓDIGO ABIERTO</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>● DISPONIBLE PARA TRABAJAR</b></samp></p>
+<p><samp>INGENIERO FRONTEND&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>CÓDIGO ABIERTO</b></samp></p>
 
 <br>
 

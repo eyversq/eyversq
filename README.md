@@ -1,33 +1,31 @@
-<div align="center">
+<h1>EYVERSQ</h1>
 
-# eyversq
+<p><samp>FRONTEND ENGINEER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>OPEN SOURCE CONTRIBUTOR</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>● AVAILABLE FOR WORK</b></samp></p>
 
-**Frontend Engineer · Open Source Contributor**
+<br>
 
-Clean, performant and accessible web interfaces.
+<p align="center"><samp>
+<b><a href="https://eyversq.github.io/">EYVERSQ:</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(PERSONAL&nbsp;GITHUB&nbsp;PROFILE&nbsp;AND&nbsp;PORTFOLIO)</b><br><br>
+<b>INDEX&nbsp;01:&nbsp;CORE&nbsp;STACK&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(REACT,&nbsp;VUE,&nbsp;TYPESCRIPT,&nbsp;NEXT.JS,&nbsp;TAILWIND&nbsp;CSS)</b><br><br>
+<b>INDEX&nbsp;02:&nbsp;FOCUS&nbsp;AREAS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(PERFORMANCE,&nbsp;ACCESSIBILITY,&nbsp;DESIGN&nbsp;SYSTEMS)</b><br><br>
+<b>INDEX&nbsp;03:&nbsp;OPEN&nbsp;SOURCE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(LIBRARIES,&nbsp;TOOLS&nbsp;&amp;&nbsp;UI,&nbsp;DOCS&nbsp;&amp;&nbsp;EXAMPLES)</b>
+<br><br><br>
+Crafting&nbsp;clean,&nbsp;performant&nbsp;and&nbsp;accessible&nbsp;web&nbsp;interfaces.&nbsp;Building&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+better&nbsp;web&nbsp;experiences&nbsp;and&nbsp;actively&nbsp;contributing&nbsp;to&nbsp;the&nbsp;open-source&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+ecosystem.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</samp></p>
 
-[Portfolio](https://eyversq.github.io/) · [GitHub](https://github.com/eyversq) · [Contact](contact.html)
+<br>
 
-![Status](https://img.shields.io/static/v1?label=status&message=available%20for%20work&color=2ea44f)
+<p align="center"><samp>
+<b>PROJECTS:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(SELECTED&nbsp;WORK,&nbsp;LIVE&nbsp;ON&nbsp;GITHUB&nbsp;PAGES)</b><br><br>
+<b><a href="https://eyversq.github.io/">WEB&nbsp;00:&nbsp;PORTFOLIO</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(EYVERSQ.GITHUB.IO,&nbsp;HTML,&nbsp;CSS,&nbsp;JS)</b>
+</samp></p>
 
-</div>
 
----
 
-## Focus
+<br>
 
-| Area | Details |
-| --- | --- |
-| Core stack | React, Vue, TypeScript, Next.js, Tailwind CSS |
-| Specialties | Performance, accessibility, design systems |
-| Open source | Libraries, tools & UI, docs & examples |
+<p align="center"><sub><samp><a href="https://www.instagram.com/eyversq/"><b>INSTAGRAM @EYVERSQ</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://eyversq.github.io/assets/cv/eyversq-CV-EN.pdf"><b>CV</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://cal.com/eyversq/15min"><b>BOOK A CALL</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:eyversq@gmail.com"><b>EMAIL</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/eyversq"><b>GITHUB</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b><a href="README-ES.md">ESPAÑOL</a></b></samp></sub></p>
 
-## Work
-
-| Project | Description | Stack |
-| --- | --- | --- |
-| [Portfolio](https://eyversq.github.io/) | Selected work, live on GitHub Pages | HTML, CSS, JS |
-
-## Contact
-
-Use the [contact form](contact.html) and I will reply by email. Open it locally or host it with the portfolio; it submits through [Formspree](https://formspree.io/f/mkjbnbol).
+<p align="center"><a href="https://github.com/sponsors/eyversq"><img alt="Sponsor" src="https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=ff6984&link=https://github.com/sponsors/eyversq"></a></p>
